@@ -1,0 +1,1 @@
+This is a weekly game development log. I'll be posting weekly updates here on how things are going!
